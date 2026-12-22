@@ -1,0 +1,7 @@
+- fix about page: add same background and change card colors to match, reposition carousel and add images
+- fix text colors on project page
+- fix padding on project pages
+- add images on project pages
+- add dev leads stories page
+- fix navbar
+- edit apply button to redirect to google doc where we will keep link
