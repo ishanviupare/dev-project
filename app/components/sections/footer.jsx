@@ -6,7 +6,7 @@ export default function Footer() {
 
       <div id="top-section" className="max-h-fit flex flex-col md:flex-row">
         <div className="max-h-100 p-0 flex flex-col align-middle items-center justify-center">
-          <img src="flori.png" />
+          <img src="./people/floriprofile.png" />
           <div className="text-center relative -top-31.25 lg:-top-50">
             <h1><b>Flori Che</b></h1>
           <p>CS '27</p>
@@ -15,7 +15,7 @@ export default function Footer() {
         </div>
 
         <div className="max-h-100 p-0 flex flex-col align-middle items-center justify-center">
-          <img src="zeel.png" />
+          <img src="./people/zeelprofile.png" />
           <div className="text-center relative -top-31.25 lg:-top-50">
             <h1><b>Zeel Patel</b></h1>
             <p>CS '27</p>
