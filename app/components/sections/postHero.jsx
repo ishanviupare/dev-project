@@ -6,9 +6,9 @@ export default function PostHero() {
             
             <h1 className="text-3xl text-center hidden md:block">BUILDING THE NEXT GENERATION OF UIC DEVELOPERS</h1>
             <div className="flex flex-col lg:flex-row">
-                <img src="post1.png" width="350px"/>
-                <img src="post2.png" width="375px"/>
-                <img src="post3.png" width="350px"/>
+                <img src="post1.png" width="350px" alt="13 weeks"/>
+                <img src="post2.png" width="375px" alt="20+ students"/>
+                <img src="post3.png" width="350px" alt="1 project"/>
             </div>
 
             <img src="bigpinkstar.svg" className="absolute animate-pulse -left-10 top-40 md:-left-20 md:-bottom-20"/>
